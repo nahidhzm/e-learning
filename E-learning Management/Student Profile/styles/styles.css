@@ -1,0 +1,859 @@
+.student-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background-color: #f7fafc;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.student-profile .depth-frame {
+  display: flex;
+  flex-direction: column;
+  min-height: 800px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+}
+
+.student-profile .div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-2 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 20px 24px;
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  width: 100%;
+  flex-grow: 1;
+  overflow-x: hidden;
+}
+
+.student-profile .depth-frame-3 {
+    /*  */
+  width: 17%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.student-profile .depth-frame-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f8f9fa;
+  border-right: 1px solid #e5e8ea;
+}
+
+.student-profile .depth-frame-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-5 {
+  display: flex;
+  gap: 12px;
+  align-self: stretch;
+  width: 100%;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .ellipse {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.student-profile .div-wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  height: 40px;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .text-wrapper {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #111416;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.student-profile .depth-frame-6 {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  position: relative;
+}
+
+.student-profile .depth-frame-7 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  align-self: stretch;
+  width: 100%;
+  background-color: #e8f0fe;
+  border-radius: 8px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .img {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-8 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .text-wrapper-2 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #1a73e8;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.student-profile .depth-frame-9 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  align-self: stretch;
+  width: 100%;
+  background-color: transparent;
+  border-radius: 8px;
+  position: relative;
+  flex: 0 0 auto;
+  transition: background-color 0.2s;
+}
+
+.student-profile .depth-frame-9:hover {
+  background-color: #f1f3f5;
+}
+
+.student-profile .depth-frame-10 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  align-self: stretch;
+  width: 100%;
+  position: relative;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.student-profile .depth-frame-10:hover {
+  background-color: #f1f3f5;
+}
+
+.student-profile .text-wrapper-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #5f6368;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.student-profile .vector {
+  position: relative;
+  width: 20px;
+  height: 18px;
+}
+
+.student-profile .text-wrapper-4 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #5f6368;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.student-profile .vector-2 {
+  position: relative;
+  width: 20px;
+  height: 12.83px;
+}
+
+.student-profile .depth-frame-11 {
+  width: 83%;
+  flex: 1;
+  flex-grow: 1;
+  margin-bottom: -2.00px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background-color: #ffffff;
+  overflow-x: auto;
+  min-width: 0;
+}
+
+.student-profile .depth-frame-12 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 24px 32px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-bottom: 1px solid #e5e8ea;
+}
+
+.student-profile .depth-frame-13 {
+  display: inline-flex;
+  flex-direction: column;
+  min-width: 288px;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-14 {
+  display: flex;
+  flex-direction: column;
+  width: 383px;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 600;
+  color: #202124;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.student-profile .p {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #5f6368;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20px;
+}
+
+.student-profile .depth-frame-15 {
+  align-items: flex-start;
+  padding: 24px 32px;
+  flex: 0 0 auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e5e8ea;
+}
+
+.student-profile .depth-frame-16 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.student-profile .depth-frame-17 {
+  display: inline-flex;
+  gap: 16px;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .ellipse-2 {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.student-profile .depth-frame-18 {
+  display: inline-flex;
+  flex-direction: column;
+  height: 128px;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-19 {
+  display: flex;
+  /* width: 152px; */
+  height: 28px;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.student-profile .text-wrapper-6 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 600;
+  color: #202124;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.student-profile .depth-frame-20 {
+  display: flex;
+  flex-direction: column;
+  width: 152px;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .text-wrapper-7 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #607589;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.student-profile .text-wrapper-8 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #607589;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.student-profile .depth-frame-21 {
+  /* min-width: 84px; */
+  /* max-width: 480px; */
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 24px;
+  background-color: #1a73e8;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.student-profile .depth-frame-21:hover {
+  background-color: #1557b0;
+}
+
+.student-profile .depth-frame-22 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .text-wrapper-9 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.student-profile .depth-frame-23 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px 32px 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.student-profile .depth-frame-24 {
+  display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 600px;
+  align-items: flex-end;
+  gap: 24px 24px;
+  padding: 8px 32px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-25 {
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  align-items: flex-start;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.student-profile .depth-frame-26 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px 0px 8px;
+  flex: 0 0 auto;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.student-profile .text-wrapper-10 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #111416;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.student-profile .depth-frame-27 {
+  height: 40px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: #dadce0;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.student-profile .depth-frame-28 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px 32px 24px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-29 {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dadce0;
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.1);
+}
+
+.student-profile .depth-frame-30 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  min-width: 100%;
+}
+
+.student-profile .depth-frame-31 {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  width: 100%;
+  flex-grow: 1;
+  background-color: #ffffff;
+}
+
+.student-profile .depth-frame-32 {
+  display: flex;
+  flex-direction: column;
+  width: 241px;
+  align-items: flex-start;
+  padding: 12px 16px;
+  position: relative;
+  align-self: stretch;
+}
+
+.student-profile .depth-frame-33 {
+  display: flex;
+  flex-direction: column;
+  width: 232px;
+  align-items: flex-start;
+  padding: 12px 16px;
+  position: relative;
+  align-self: stretch;
+}
+
+.student-profile .depth-frame-34 {
+  display: flex;
+  flex-direction: column;
+  width: 186px;
+  align-items: flex-start;
+  padding: 12px 16px;
+  position: relative;
+  align-self: stretch;
+}
+
+.student-profile .depth-frame-35 {
+  display: flex;
+  flex-direction: column;
+  width: 216px;
+  align-items: flex-start;
+  padding: 12px 16px;
+  position: relative;
+  align-self: stretch;
+  margin-right: -1.00px;
+}
+
+.student-profile .depth-frame-36 {
+  display: flex;
+  height: 72px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-color: #e5e8ea;
+}
+
+.student-profile .depth-frame-37 {
+  width: 241px;
+  display: flex;
+  flex-direction: column;
+  height: 72px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  position: relative;
+  margin-bottom: -1.00px;
+}
+
+.student-profile .text-wrapper-11 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #111416;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.student-profile .depth-frame-38 {
+  width: 232px;
+  display: flex;
+  flex-direction: column;
+  height: 72px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  position: relative;
+  margin-bottom: -1.00px;
+}
+
+.student-profile .text-wrapper-12 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #607589;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.student-profile .depth-frame-39 {
+  width: 186px;
+  display: flex;
+  flex-direction: column;
+  height: 72px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  position: relative;
+  margin-bottom: -1.00px;
+}
+
+.student-profile .depth-frame-40 {
+  display: flex;
+  min-width: 84px;
+  max-width: 480px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 12px;
+  position: relative;
+  width: 100%;
+  background-color: #e8f0fe;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.student-profile .text-wrapper-13 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #1a73e8;
+  font-size: 13px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.student-profile .depth-frame-41 {
+  width: 216px;
+  margin-right: -1.00px;
+  display: flex;
+  flex-direction: column;
+  height: 72px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  position: relative;
+  margin-bottom: -1.00px;
+}
+
+.student-profile .depth-frame-42 {
+  height: 72px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.student-profile .depth-frame-43 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-44 {
+  flex-direction: column;
+  width: 86px;
+  align-items: flex-start;
+  flex: 0 0 auto;
+  display: flex;
+  position: relative;
+}
+
+.student-profile .text-wrapper-14 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #607589;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.student-profile .depth-frame-45 {
+  flex-direction: column;
+  width: 83px;
+  align-items: flex-start;
+  flex: 0 0 auto;
+  display: flex;
+  position: relative;
+}
+
+.student-profile .depth-frame-46 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px 32px 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-47 {
+  height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  border-bottom: 1px solid #f1f3f5;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.student-profile .depth-frame-47:hover {
+  background-color: #f8f9fa;
+}
+
+.student-profile .text-wrapper-15 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 400;
+  color: #111416;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.student-profile .depth-frame-48 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 24px 32px;
+  position: relative;
+  align-self: stretch;
+  width: 80%;
+  flex: 0 0 auto;
+}
+
+.student-profile .depth-frame-49 {
+  display: inline-flex;
+  min-width: 84px;
+  max-width: 480px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 24px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #1a73e8;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.student-profile .depth-frame-49:hover {
+  background-color: #1557b0;
+}
+
+.student-profile .text-wrapper-16 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Lexend", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 21px;
+  white-space: nowrap;
+}
